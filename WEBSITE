@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    Pre-Navratri Event Website Template
+    Updated:
+    - Event date: 13 Sept (set to 6:00 PM IST by default)
+    - Organizer: THE JAAYVEE WORLD
+  -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pre-Navratri Night 2025 | Garba & Dandiya Bash</title>
+  <meta name="description" content="Kick off Navratri with garba, dandiya, live dhol, food stalls, contests and more. Book your passes now!" />
+  <meta name="theme-color" content="#ff6a00" />
+  <meta name="author" content="THE JAAYVEE WORLD" />
+  <meta property="og:title" content="Pre-Navratri Night 2025" />
+  <meta property="og:description" content="Dance into Navratri with Garba, Dandiya, live dhol, food & fun. Join us!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1602526210533-73c82bd59e37?q=80&w=1600&auto=format&fit=crop" />
+  <meta property="og:site_name" content="THE JAAYVEE WORLD" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg:#0b0414;
+      --bg2:#170726;
+      --primary:#ff6a00;
+      --accent:#d4145a;
+      --accent2:#7b2fff;
+      --gold:#f7b500;
+      --text:#f7f3ff;
+      --muted:#cdbde1;
+      --card:rgba(255,255,255,.06);
+      --border:rgba(255,255,255,.14);
+      --shadow:0 12px 40px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #2a0a48 0%, transparent 60%),
+        radial-gradient(900px 500px at 110% 10%, #42084e 0%, transparent 60%),
+        linear-gradient(160deg, var(--bg) 0%, var(--bg2) 100%);
+      line-height:1.6;
+      overflow-x:hidden;
+    }
+    .container{width:min(1200px, 92vw); margin:0 auto}
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    button{font:inherit}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:saturate(140%) blur(10px);
+      background:rgba(11,4,20,.5);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+    }
+    .brand{display:flex; align-items:center; gap:12px}
+    .brand .logo{
+      width:40px; height:40px; border-radius:12px;
+      background: conic-gradient(from 0deg, var(--primary), var(--accent), var(--accent2), var(--primary));
+      box-shadow:0 6px 18px rgba(212,20,90,.35);
+      position:relative; overflow:hidden;
+    }
+    .brand .logo::after{
+      content:""; position:absolute; inset:2px; border-radius:10px; background:rgba(0,0,0,.25)
+    }
+    .brand h1{font: 800 18px Poppins,Inter,sans-serif; letter-spacing:.4px; margin:0}
+    nav ul{display:flex; gap:20px; list-style:none; margin:0; padding:0}
+    nav a{padding:8px 10px; border-radius:10px; color:var(--muted)}
+    nav a:hover, nav a:focus{color:var(--text); background:var(--card)}
+    .cta{
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      color:#fff; padding:10px 16px; border:none; border-radius:12px; cursor:pointer;
+      box-shadow:0 6px 18px rgba(255,106,0,.35);
+    }
+    .hamburger{display:none; background:transparent; border:none; color:var(--text); font-size:24px}
+
+    /* Hero */
+    .hero{
+      position:relative; padding:72px 0 36px;
+      background:
+        radial-gradient(600px 280px at 70% 0%, rgba(255,106,0,.20), transparent 70%),
+        radial-gradient(500px 260px at 20% 20%, rgba(212,20,90,.17), transparent 70%);
+      overflow:hidden;
+    }
+    .hero-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:32px; align-items:center}
+    .title{font:800 46px Poppins,Inter,sans-serif; margin:0 0 8px}
+    .subtitle{color:var(--muted); margin:0 0 18px}
+    .badges{display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 22px}
+    .badge{border:1px solid var(--border); padding:6px 10px; border-radius:999px; color:#fff80f; background:rgba(255,255,255,.04)}
+    .actions{display:flex; gap:12px; flex-wrap:wrap; margin:22px 0}
+    .btn{
+      padding:12px 16px; border-radius:12px; border:1px solid var(--border); background:var(--card); color:#fff
+    }
+    .btn.primary{background:linear-gradient(135deg,var(--primary),var(--accent)); border:none}
+    .btn:hover{transform:translateY(-1px); transition:.2s ease; box-shadow:var(--shadow)}
+    .hero-media{
+      position:relative; border-radius:20px; overflow:hidden; border:1px solid var(--border);
+      background:#12061e;
+    }
+    .hero-media img{width:100%; height:100%; object-fit:cover}
+    .glow{
+      position:absolute; inset:auto auto -30% -30%;
+      width:320px; height:320px; filter:blur(60px);
+      background:radial-gradient(circle at 50% 50%, rgba(255,106,0,.32), rgba(212,20,90,.0) 70%);
+      pointer-events:none
+    }
+
+    /* Countdown */
+    .countdown{
+      display:flex; gap:12px; flex-wrap:wrap; margin-top:10px
+    }
+    .cd-item{
+      background:var(--card); border:1px solid var(--border);
+      padding:10px 12px; border-radius:12px; text-align:center; min-width:84px
+    }
+    .cd-item span{display:block; font:800 22px Poppins,Inter,sans-serif}
+    .cd-item label{font-size:12px; color:var(--muted)}
+
+    /* Sections */
+    section{padding:64px 0}
+    .section-title{font:700 28px Poppins,Inter,sans-serif; margin:0 0 8px}
+    .section-sub{color:var(--muted); margin:0 0 24px}
+
+    /* Highlights */
+    .grid{display:grid; gap:16px}
+    .grid.cards{grid-template-columns:repeat(4,1fr)}
+    .card{
+      background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; box-shadow:var(--shadow)
+    }
+    .card h3{margin:0 0 6px; font:600 18px Poppins,Inter,sans-serif}
+    .card p{margin:0; color:var(--muted)}
+
+    /* Schedule */
+    .timeline{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+    .slot{
+      display:flex; gap:12px; align-items:flex-start; padding:14px; border-radius:14px;
+      background:rgba(255,255,255,.04); border:1px solid var(--border)
+    }
+    .time{font-weight:700; color:#ffe08a; min-width:92px}
+    .slot h4{margin:0 0 4px; font:600 16px Poppins}
+    .slot p{margin:0; color:var(--muted)}
+
+    /* Performers */
+    .performers{grid-template-columns:repeat(3,1fr)}
+    .artist{overflow:hidden}
+    .artist .pic{height:220px; border-radius:12px; overflow:hidden; border:1px solid var(--border)}
+    .artist h4{margin:10px 0 6px}
+    .tag{display:inline-block; font-size:12px; color:#fff; background:linear-gradient(135deg,var(--accent),var(--accent2));
+      border-radius:999px; padding:4px 8px; border:1px solid var(--border)}
+
+    /* Tickets */
+    .tickets{grid-template-columns:repeat(4,1fr)}
+    .price{font:800 28px Poppins}
+    .ticket .features{margin:10px 0 14px; color:var(--muted); font-size:14px}
+    .ticket .buy{width:100%; padding:12px; border-radius:12px; border:1px solid var(--border); background:linear-gradient(135deg,var(--primary),var(--accent)); color:#fff}
+
+    /* Venue */
+    .venue-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+
+    /* FAQ */
+    details{background:rgba(255,255,255,.04); border:1px solid var(--border); border-radius:12px; padding:12px}
+    summary{cursor:pointer; font-weight:600}
+    details p{color:var(--muted); margin:10px 0 0}
+
+    /* Contact/RSVP */
+    .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+    form{display:grid; gap:10px}
+    input, select, textarea{
+      padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:rgba(255,255,255,.04); color:#fff
+    }
+    .success{display:none; color:#a7ffb3; font-weight:600}
+
+    /* Sponsors */
+    .sponsors{display:grid; grid-template-columns:repeat(5,1fr); gap:16px}
+    .sponsors .sp{
+      background:rgba(255,255,255,.04); border:1px solid var(--border); border-radius:12px; height:68px; display:grid; place-items:center; color:#fff
+    }
+
+    /* Footer */
+    footer{padding:28px 0; border-top:1px solid var(--border); color:var(--muted)}
+    .socials{display:flex; gap:12px}
+    .socials a{
+      width:36px; height:36px; display:grid; place-items:center; border-radius:10px; background:rgba(255,255,255,.06); border:1px solid var(--border)
+    }
+
+    /* Back to top */
+    .to-top{
+      position:fixed; right:18px; bottom:18px; width:44px; height:44px; border-radius:12px; background:linear-gradient(135deg,var(--primary),var(--accent));
+      display:grid; place-items:center; color:#fff; border:none; box-shadow:var(--shadow); cursor:pointer; opacity:0; pointer-events:none; transition:.25s
+    }
+    .to-top.show{opacity:1; pointer-events:auto}
+
+    /* Responsive */
+    @media (max-width: 1024px){
+      .grid.cards{grid-template-columns:repeat(2,1fr)}
+      .timeline{grid-template-columns:1fr}
+      .performers{grid-template-columns:repeat(2,1fr)}
+      .tickets{grid-template-columns:repeat(2,1fr)}
+      .venue-grid{grid-template-columns:1fr}
+      .sponsors{grid-template-columns:repeat(3,1fr)}
+      .hero-grid{grid-template-columns:1fr}
+    }
+    @media (max-width: 680px){
+      nav ul{display:none}
+      .hamburger{display:block}
+      .mobile-menu{display:none; position:absolute; inset:60px 16px auto 16px; background:rgba(11,4,20,.95); border:1px solid var(--border); border-radius:14px; padding:12px}
+      .mobile-menu ul{list-style:none; padding:0; margin:0; display:grid; gap:6px}
+      .grid.cards{grid-template-columns:1fr}
+      .performers{grid-template-columns:1fr}
+      .tickets{grid-template-columns:1fr}
+      .sponsors{grid-template-columns:repeat(2,1fr)}
+      .contact-grid{grid-template-columns:1fr}
+      .title{font-size:36px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav" role="navigation" aria-label="Primary">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1>Pre-Navratri Night 2025</h1>
+      </div>
+      <nav>
+        <ul aria-label="Section links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#tickets">Tickets</a></li>
+          <li><a href="#venue">Venue</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="cta" onclick="document.getElementById('tickets').scrollIntoView({behavior:'smooth'})">Get Passes</button>
+      <button class="hamburger" aria-label="Open menu" id="menuBtn">☰</button>
+    </div>
+    <div class="mobile-menu container" id="mobileMenu">
+      <ul>
+        <li><a href="#about" onclick="toggleMenu(false)">About</a></li>
+        <li><a href="#schedule" onclick="toggleMenu(false)">Schedule</a></li>
+        <li><a href="#tickets" onclick="toggleMenu(false)">Tickets</a></li>
+        <li><a href="#venue" onclick="toggleMenu(false)">Venue</a></li>
+        <li><a href="#faq" onclick="toggleMenu(false)">FAQ</a></li>
+        <li><a href="#contact" onclick="toggleMenu(false)">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badges">
+            <span class="badge">Garba • Dandiya • Live Dhol</span>
+            <span class="badge">Family Friendly</span>
+            <span class="badge">Best Dressed Prizes</span>
+          </div>
+          <h2 class="title">Dance into Navratri with us!</h2>
+          <p class="subtitle">Kickstart the festive vibes with non-stop Garba, vibrant Dandiya rounds, folk performances, food stalls and more.</p>
+          <p class="subtitle" id="organizerLine">Organized by THE JAAYVEE WORLD</p>
+
+          <div class="countdown" role="timer" aria-live="polite">
+            <div class="cd-item"><span id="cd-days">--</span><label>Days</label></div>
+            <div class="cd-item"><span id="cd-hours">--</span><label>Hours</label></div>
+            <div class="cd-item"><span id="cd-mins">--</span><label>Mins</label></div>
+            <div class="cd-item"><span id="cd-secs">--</span><label>Secs</label></div>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" href="#tickets">Book Passes</a>
+            <a class="btn" id="calLink" href="#" download="pre-navratri.ics">Add to Calendar</a>
+            <a class="btn" href="#schedule">View Schedule</a>
+          </div>
+
+          <p style="color:var(--muted); margin-top:10px">When: <strong id="eventWhen">Sat, 13 Sep 2025 · 6:00 PM</strong> • Where: <strong id="eventWhere">Your Venue, Your City</strong></p>
+        </div>
+
+        <div class="hero-media" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764ce7?q=80&w=1600&auto=format&fit=crop" alt="People dancing Garba and Dandiya in colorful attire" />
+          <div class="glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <h3 class="section-title">About the Event</h3>
+        <p class="section-sub">A joyous prelude to Navratri featuring traditional Garba beats, Dandiya raas, live dhol, folk acts, and a delicious food bazaar. Come with friends and family — all ages welcome!</p>
+
+        <div class="grid cards">
+          <div class="card">
+            <h3>Live Dhol & DJ</h3>
+            <p>High-energy dhol meets folk + Bollywood mixes to keep the circles spinning.</p>
+          </div>
+          <div class="card">
+            <h3>Dandiya Sticks</h3>
+            <p>Bring your own or rent on-site. Limited sticks available at the gate.</p>
+          </div>
+          <div class="card">
+            <h3>Dress to Impress</h3>
+            <p>Traditional attire encouraged. Exciting prizes for Best Dressed and Best Group!</p>
+          </div>
+          <div class="card">
+            <h3>Food & Stalls</h3>
+            <p>Savor chaats, sweets, and festive favorites from curated vendors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule -->
+    <section id="schedule">
+      <div class="container">
+        <h3 class="section-title">Schedule</h3>
+        <p class="section-sub">Subject to change. Arrive early to avoid queues.</p>
+        <div class="timeline">
+          <div class="slot">
+            <div class="time">6:00 PM</div>
+            <div>
+              <h4>Gates Open</h4>
+              <p>Check-in, collect dandiya sticks, and explore the food stalls.</p>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="time">6:30 PM</div>
+            <div>
+              <h4>Aarti & Opening</h4>
+              <p>Lighting ceremony and welcome notes.</p>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="time">7:00 PM</div>
+            <div>
+              <h4>Garba Session I</h4>
+              <p>Classic and contemporary garba rounds with live dhol.</p>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="time">8:30 PM</div>
+            <div>
+              <h4>Dandiya Raas</h4>
+              <p>Grab your sticks — synchronized moves, colorful circles, pure joy.</p>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="time">9:30 PM</div>
+            <div>
+              <h4>Folk Performance</h4>
+              <p>Special guest troupe lights up the stage.</p>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="time">10:00 PM</div>
+            <div>
+              <h4>Garba Session II</h4>
+              <p>Requests, mashups, and high-energy finale.</p>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="time">11:30 PM</div>
+            <div>
+              <h4>Awards & Photo Op</h4>
+              <p>Best Dressed, Best Group, and Community Star recognitions.</p>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="time">12:00 AM</div>
+            <div>
+              <h4>Closing Aarti</h4>
+              <p>Thank you and see you during Navratri!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Performers -->
+    <section id="performers">
+      <div class="container">
+        <h3 class="section-title">Performers & Guests</h3>
+        <p class="section-sub">A blend of traditional and contemporary vibes.</p>
+        <div class="grid performers">
+          <div class="card artist">
+            <div class="pic">
+              <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1200&auto=format&fit=crop" alt="DJ performing live" />
+            </div>
+            <h4>DJ Rhythm</h4>
+            <span class="tag">Bollywood • Folk Mix</span>
+          </div>
+          <div class="card artist">
+            <div class="pic">
+              <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1200&auto=format&fit=crop" alt="Dhol player" />
+            </div>
+            <h4>Dhol Collective</h4>
+            <span class="tag">Live Dhol</span>
+          </div>
+          <div class="card artist">
+            <div class="pic">
+              <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?q=80&w=1200&auto=format&fit=crop" alt="Folk dance troupe" />
+            </div>
+            <h4>Raas Troupe</h4>
+            <span class="tag">Folk Performance</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tickets -->
+    <section id="tickets">
+      <div class="container">
+        <h3 class="section-title">Passes & Pricing</h3>
+        <p class="section-sub">Limited early-bird passes. Taxes may apply. Valid ID required.</p>
+        <div class="grid tickets">
+          <div class="card ticket" data-link="https://your-ticket-link.com/early-bird">
+            <h4>Early Bird</h4>
+            <div class="price">₹299</div>
+            <ul class="features">
+              <li>Entry before 7:00 PM</li>
+              <li>General floor access</li>
+            </ul>
+            <button class="buy" onclick="openTicket(this)">Buy Early Bird</button>
+          </div>
+          <div class="card ticket" data-link="https://your-ticket-link.com/regular">
+            <h4>Regular</h4>
+            <div class="price">₹399</div>
+            <ul class="features">
+              <li>Anytime entry</li>
+              <li>General floor access</li>
+            </ul>
+            <button class="buy" onclick="openTicket(this)">Buy Regular</button>
+          </div>
+          <div class="card ticket" data-link="https://your-ticket-link.com/group">
+            <h4>Group of 4</h4>
+            <div class="price">₹1,399</div>
+            <ul class="features">
+              <li>Save more with friends</li>
+              <li>Priority entry lane</li>
+            </ul>
+            <button class="buy" onclick="openTicket(this)">Buy Group Pass</button>
+          </div>
+          <div class="card ticket" data-link="https://your-ticket-link.com/vip">
+            <h4>VIP</h4>
+            <div class="price">₹799</div>
+            <ul class="features">
+              <li>Stage-side access</li>
+              <li>VIP lounge</li>
+            </ul>
+            <button class="buy" onclick="openTicket(this)">Buy VIP</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venue -->
+    <section id="venue">
+      <div class="container">
+        <h3 class="section-title">Venue</h3>
+        <p class="section-sub">Easy access, ample parking. Follow on-site signage.</p>
+        <div class="venue-grid">
+          <div class="card">
+            <h4 id="venueName">Your Venue Name</h4>
+            <p id="venueAddress">123 Festival Ground, Your City, Your State</p>
+            <p class="section-sub">Gates open 6:00 PM • Last entry 10:30 PM</p>
+            <div class="actions">
+              <a class="btn" id="mapLink" target="_blank" rel="noopener">Open in Maps</a>
+              <a class="btn" href="#contact">Need Help?</a>
+            </div>
+          </div>
+          <div class="card" style="padding:0; overflow:hidden">
+            <iframe id="mapFrame" title="Map" width="100%" height="320" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Your%20Venue%20Your%20City&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <h3 class="section-title">FAQs</h3>
+        <div class="grid" style="grid-template-columns:1fr 1fr; gap:16px">
+          <details class="card"><summary>Is there a dress code?</summary><p>Traditional festive wear encouraged. Comfortable shoes recommended.</p></details>
+          <details class="card"><summary>Are kids allowed?</summary><p>Yes! Family friendly event. Children under 5 enter free with an adult.</p></details>
+          <details class="card"><summary>Can I bring my own dandiya sticks?</summary><p>Yes, bring your own. Limited sticks available for rent at the gate.</p></details>
+          <details class="card"><summary>Parking and entry?</summary><p>On-site parking available. Please follow volunteers and signage.</p></details>
+          <details class="card"><summary>Outside food/drinks?</summary><p>Outside food is not permitted. Water bottles allowed; food stalls available.</p></details>
+          <details class="card"><summary>Refund policy</summary><p>Passes are non-refundable but transferable unless event is cancelled/postponed.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact + RSVP -->
+    <section id="contact">
+      <div class="container">
+        <h3 class="section-title">Contact & RSVP</h3>
+        <p class="section-sub">Have questions or coming with a group? Let us know.</p>
+        <div class="contact-grid">
+          <div class="card">
+            <form id="rsvpForm" novalidate>
+              <div class="grid" style="grid-template-columns:1fr 1fr; gap:10px">
+                <input type="text" name="name" placeholder="Full name*" required />
+                <input type="email" name="email" placeholder="Email*" required />
+              </div>
+              <div class="grid" style="grid-template-columns:1fr 1fr; gap:10px">
+                <input type="tel" name="phone" placeholder="Phone*" required />
+                <select name="tickets" required>
+                  <option value="">Tickets needed*</option>
+                  <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+                </select>
+              </div>
+              <textarea name="message" rows="3" placeholder="Message (optional)"></textarea>
+              <button class="btn primary" type="submit">Submit RSVP</button>
+              <div id="rsvpSuccess" class="success">Thanks! We’ll be in touch shortly.</div>
+            </form>
+          </div>
+          <div class="card">
+            <h4>Reach us</h4>
+            <p>Email: <a href="mailto:hello@prenavratri.com">hello@prenavratri.com</a></p>
+            <p>Phone: <a href="tel:+911234567890">+91 12345 67890</a></p>
+            <div class="socials" style="margin-top:10px">
+              <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                <!-- Instagram SVG -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm0 2h10c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3zm11 1.5a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M22 12a10 10 0 10-11.6 9.9v-7h-2.4V12h2.4V9.7c0-2.4 1.4-3.7 3.6-3.7 1 0 2 .2 2 .2v2.2h-1.1c-1.1 0-1.4.7-1.4 1.4V12h2.5l-.4 2.9h-2.1v7A10 10 0 0022 12"/></svg>
+              </a>
+              <a href="https://wa.me/911234567890" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.5A10.5 10.5 0 003.2 17.7L2 22l4.4-1.2a10.5 10.5 0 0014-17.3zM12 20a8 8 0 01-4.1-1.1l-.3-.2-2.4.7.7-2.3-.2-.3A8 8 0 1112 20zm4.5-5.8c-.3-.2-1.8-.9-2.1-1s-.5-.1-.7.2c-.2.2-.8 1-1 1.2-.2.2-.3.2-.6.1a6.5 6.5 0 01-1.9-1.2 7 7 0 01-1.3-1.6c-.2-.4 0-.6.1-.8l.3-.3c.1-.2.2-.3.2-.5s-.1-.4-.2-.6c-.2-.2-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4l-.6-.1c-.2 0-.6.1-1 .5s-1.3 1.3-1.3 3.1 1.3 3.6 1.5 3.9c.2.2 2.6 3.9 6.3 5.3.9.4 1.7.6 2.3.8a5.4 5.4 0 002.1.1c.7-.1 2.1-.9 2.4-1.8.3-.9.3-1.6.2-1.8s-.3-.4-.6-.6z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsors -->
+    <section id="sponsors">
+      <div class="container">
+        <h3 class="section-title">Sponsors & Partners</h3>
+        <p class="section-sub">Thanks to our supporters</p>
+        <div class="sponsors">
+          <div class="sp">Brand A</div>
+          <div class="sp">Brand B</div>
+          <div class="sp">Brand C</div>
+          <div class="sp">Brand D</div>
+          <div class="sp">Brand E</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap">
+      <div>© <span id="year"></span> THE JAAYVEE WORLD · Pre-Navratri Night. All rights reserved.</div>
+      <div class="socials">
+        <a href="#home" title="Back to top">↑</a>
+        <a href="mailto:hello@prenavratri.com" title="Email">✉</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" title="Instagram">IG</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script>
+    // ========== Customize these ==========
+    const EVENT_NAME = "Pre-Navratri Night 2025";
+    const ORGANIZER = "THE JAAYVEE WORLD";
+    // ISO with timezone; updated to 13 Sept (6:00 PM IST by default)
+    const EVENT_DATE_ISO = "2025-09-13T18:00:00+05:30";
+    const VENUE_NAME = "Your Venue Name";
+    const VENUE_ADDRESS = "123 Festival Ground, Your City, Your State";
+    const MAP_QUERY = encodeURIComponent(`${VENUE_NAME} ${VENUE_ADDRESS}`);
+    const MAP_URL = `https://maps.google.com/?q=${MAP_QUERY}`;
+    const SHARE_URL = "https://example.com"; // update to your domain
+    // =====================================
+
+    // Header mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function toggleMenu(force){
+      const willOpen = typeof force === 'boolean' ? force : mobileMenu.style.display !== 'block';
+      mobileMenu.style.display = willOpen ? 'block' : 'none';
+      menuBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    }
+    menuBtn?.addEventListener('click', () => toggleMenu());
+
+    // Back to top visibility
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', ()=>{
+      if(window.scrollY > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    });
+    toTop?.addEventListener('click', ()=>window.scrollTo({top:0, behavior:'smooth'}));
+
+    // Insert dynamic text
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('venueName').textContent = VENUE_NAME;
+    document.getElementById('venueAddress').textContent = VENUE_ADDRESS;
+    document.getElementById('eventWhere').textContent = `${VENUE_NAME}, ${VENUE_ADDRESS.split(',')[1] ? VENUE_ADDRESS.split(',')[1].trim() : VENUE_ADDRESS}`;
+    document.getElementById('mapLink').href = MAP_URL;
+    document.getElementById('mapFrame').src = `https://www.google.com/maps?q=${MAP_QUERY}&output=embed`;
+    document.getElementById('organizerLine').textContent = `Organized by ${ORGANIZER}`;
+
+    // Format event date for display (e.g., Sat, 13 Sep 2025 · 6:00 PM)
+    const eventDate = new Date(EVENT_DATE_ISO);
+    const disp = eventDate.toLocaleString([], {weekday:'short', day:'2-digit', month:'short', year:'numeric', hour:'numeric', minute:'2-digit'});
+    document.getElementById('eventWhen').textContent = disp.replace(',', '');
+
+    // Countdown
+    const cdEls = {
+      d: document.getElementById('cd-days'),
+      h: document.getElementById('cd-hours'),
+      m: document.getElementById('cd-mins'),
+      s: document.getElementById('cd-secs')
+    };
+    function updateCountdown(){
+      const now = new Date();
+      const diff = eventDate - now;
+      if(diff <= 0){
+        cdEls.d.textContent = '00';
+        cdEls.h.textContent = '00';
+        cdEls.m.textContent = '00';
+        cdEls.s.textContent = '00';
+        return;
+      }
+      const d = Math.floor(diff / (1000*60*60*24));
+      const h = Math.floor((diff / (1000*60*60)) % 24);
+      const m = Math.floor((diff / (1000*60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+      cdEls.d.textContent = String(d).padStart(2,'0');
+      cdEls.h.textContent = String(h).padStart(2,'0');
+      cdEls.m.textContent = String(m).padStart(2,'0');
+      cdEls.s.textContent = String(s).padStart(2,'0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Add to Calendar (ICS)
+    function pad(n){return String(n).padStart(2,'0')}
+    function toICSDate(dt){
+      const y=dt.getFullYear(), mo=pad(dt.getMonth()+1), da=pad(dt.getDate());
+      const ho=pad(dt.getHours()), mi=pad(dt.getMinutes()), se=pad(dt.getSeconds());
+      return `${y}${mo}${da}T${ho}${mi}${se}`;
+    }
+    (function setupICS(){
+      const start = new Date(EVENT_DATE_ISO);
+      const end = new Date(start.getTime() + 4*60*60*1000); // 4 hours
+      const ics = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Pre-Navratri//EN",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        "BEGIN:VEVENT",
+        `UID:${Date.now()}@prenavratri`,
+        `DTSTAMP:${toICSDate(new Date())}Z`,
+        `DTSTART:${toICSDate(start)}Z`,
+        `DTEND:${toICSDate(end)}Z`,
+        `SUMMARY:${EVENT_NAME}`,
+        `DESCRIPTION:Garba & Dandiya Night. Organizer: ${ORGANIZER}. Details: ${SHARE_URL}`,
+        `LOCATION:${VENUE_NAME}, ${VENUE_ADDRESS}`,
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+      const blob = new Blob([ics], {type:"text/calendar"});
+      const url = URL.createObjectURL(blob);
+      const calLink = document.getElementById('calLink');
+      calLink.href = url;
+      calLink.addEventListener('click', ()=> setTimeout(()=>URL.revokeObjectURL(url), 2000), {once:true});
+    })();
+
+    // Tickets buttons
+    function openTicket(btn){
+      const card = btn.closest('.ticket');
+      const link = card?.getAttribute('data-link');
+      if(link){ window.open(link, '_blank'); }
+    }
+
+    // RSVP form (demo)
+    const form = document.getElementById('rsvpForm');
+    form?.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      if(!data.name || !data.email || !data.phone || !data.tickets){
+        alert('Please fill all required fields.');
+        return;
+      }
+      // Simulate async submit
+      setTimeout(()=>{
+        document.getElementById('rsvpSuccess').style.display = 'block';
+        form.reset();
+      }, 500);
+    });
+
+    // Close mobile menu on outside click
+    document.addEventListener('click', (e)=>{
+      if(!mobileMenu.contains(e.target) && e.target !== menuBtn){
+        toggleMenu(false);
+      }
+    });
+  </script>
+</body>
+</html>
